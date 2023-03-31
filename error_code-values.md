@@ -7,7 +7,7 @@
 6: No se detecta un campo contraseña
 7: No se detecta el campo mail
 8: La contraseña a introducir no cumple con los requisitos
-
+9: El nickname ya existe
 
 
 Requisitos de nueva contraseña:
