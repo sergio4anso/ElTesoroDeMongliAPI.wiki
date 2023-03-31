@@ -9,6 +9,7 @@
 8: La contraseña a introducir no cumple con los requisitos
 9: El nickname ya existe
 10: Error al operar con la base de datos
+11: Error al enviar correo de validación
 
 
 Requisitos de nueva contraseña:
