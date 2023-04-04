@@ -2,7 +2,7 @@
 1: El mail ya existe
 2: El formato de mail no es válido
 3: La petición de la api no es POST
-4: No se detecta json como entrada de datos
+4: No se detecta json como entrada de datos o los parámetros no son los válidos
 5: No se detecta un campo nickname
 6: No se detecta un campo contraseña
 7: No se detecta el campo mail
@@ -12,7 +12,7 @@
 11: Error al enviar correo de validación
 12: Password incorrecta
 13: Cuenta no activada
-14: Mail o nickname no existe
+14: Usuario no existe o no esta activa
 
 
 Requisitos de nueva contraseña:
