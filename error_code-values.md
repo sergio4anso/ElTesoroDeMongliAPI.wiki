@@ -15,6 +15,7 @@
 14: Usuario no existe o no esta activa
 15: Token no válido
 16: La entrada no es tipo array
+17: Datos del array no válidos
 
 
 Requisitos de nueva contraseña:
