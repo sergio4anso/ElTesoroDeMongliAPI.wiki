@@ -10,6 +10,9 @@
 9: El nickname ya existe
 10: Error al operar con la base de datos
 11: Error al enviar correo de validación
+12: Password incorrecta
+13: Cuenta no activada
+14: Mail o nickname no existe
 
 
 Requisitos de nueva contraseña:
