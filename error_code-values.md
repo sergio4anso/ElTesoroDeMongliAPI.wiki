@@ -13,6 +13,7 @@
 12: Password incorrecta
 13: Cuenta no activada
 14: Usuario no existe o no esta activa
+15: Token no válido
 
 
 Requisitos de nueva contraseña:
